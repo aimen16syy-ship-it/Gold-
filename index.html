@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b0b0e">
+  <title>Gold AI — Your Intelligence Hub</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <div class="brand"><div class="brand-mark">G</div><div><b>GOLD AI</b><small>INTELLIGENCE HUB</small></div></div>
+      <button class="new-chat" id="newChat">＋ <span data-i18n="newChat">New chat</span></button>
+      <div class="nav-label" data-i18n="workspace">WORKSPACE</div>
+      <button class="nav-item active">✧ <span data-i18n="chat">AI Chat</span></button>
+      <button class="nav-item" id="researchBtn">⌕ <span data-i18n="research">Research</span></button>
+      <button class="nav-item" id="codeBtn">⌘ <span data-i18n="codeLab">Code Lab</span></button>
+      <button class="nav-item" id="filesBtn">▧ <span data-i18n="files">File Lab</span></button>
+      <div class="sidebar-bottom">
+        <div class="nav-label" data-i18n="preferences">PREFERENCES</div>
+        <button class="nav-item" id="languageBtn">文 <span data-i18n="language">Language: English</span></button>
+        <button class="nav-item" id="settingsBtn">⚙ <span data-i18n="settings">Settings</span></button>
+        <div class="profile"><div class="avatar">G</div><div><b>Guest</b><small data-i18n="freePreview">Free preview</small></div><span class="online-dot"></span></div>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="icon-btn mobile-only" id="menuBtn" aria-label="Menu">☰</button>
+        <div class="breadcrumb"><span>Gold AI</span><i>/</i><b data-i18n="assistant">Assistant</b></div>
+        <div class="top-actions">
+          <span class="status"><span></span><em data-i18n="demoMode">Demo mode</em></span>
+          <button class="icon-btn" id="themeBtn" title="Toggle theme">◐</button>
+        </div>
+      </header>
+
+      <section class="content" id="content">
+        <div class="hero">
+          <div class="eyebrow"><span class="spark">✦</span> <span data-i18n="welcomeLabel">A NEW ERA OF INTELLIGENCE</span></div>
+          <h1 data-i18n="heroTitle">One space.<br><span>Infinite possibilities.</span></h1>
+          <p data-i18n="heroText">Explore ideas, build with code, and work smarter with your AI workspace.</p>
+        </div>
+
+        <div class="model-row">
+          <div><small data-i18n="modelLabel">MODEL ROUTER</small><b data-i18n="chooseModel">Choose an AI model</b></div>
+          <select id="modelSelect" aria-label="AI model">
+            <option value="auto">Auto — Best available</option>
+            <option value="gpt">OpenAI (connect API)</option>
+            <option value="claude">Claude (connect API)</option>
+            <option value="gemini">Gemini (connect API)</option>
+            <option value="deepseek">DeepSeek (connect API)</option>
+            <option value="local">Local / open model</option>
+          </select>
+        </div>
+
+        <div class="suggestions">
+          <button class="suggestion" data-prompt="Explain a difficult topic in simple steps."><span>✧</span><b data-i18n="ideaTitle">Learn something</b><small data-i18n="ideaDesc">Understand a complex topic</small></button>
+          <button class="suggestion" data-prompt="Help me plan and structure a modern website."><span>⌘</span><b data-i18n="buildTitle">Build a project</b><small data-i18n="buildDesc">Plan an app or website</small></button>
+          <button class="suggestion" data-prompt="Review this code and explain how to improve it safely."><span>⟨/⟩</span><b data-i18n="codeTitle">Work with code</b><small data-i18n="codeDesc">Debug and understand code</small></button>
+        </div>
+
+        <div class="chat-area" id="chatArea">
+          <div class="empty-note" id="emptyNote"><span>✦</span><p data-i18n="emptyNote">Your conversation will appear here.</p></div>
+        </div>
+
+        <form class="composer" id="chatForm">
+          <textarea id="promptInput" rows="1" data-placeholder="messagePlaceholder" placeholder="Message Gold AI..." aria-label="Message Gold AI"></textarea>
+          <div class="composer-bottom">
+            <div class="composer-tools"><button type="button" class="tool-btn" id="attachBtn">＋ <span data-i18n="attach">Attach</span></button><span class="hint" data-i18n="attachHint">File uploads will be enabled in a later step</span></div>
+            <button class="send-btn" type="submit"><span data-i18n="send">Send</span> <b>↑</b></button>
+          </div>
+        </form>
+        <p class="disclaimer" data-i18n="disclaimer">Preview interface — connect an AI provider in the next setup step. Never paste secret API keys into this page.</p>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
