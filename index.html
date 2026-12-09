@@ -1,62 +1,47 @@
 <!doctype html>
 <html lang="ar" dir="rtl">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-  <meta name="theme-color" content="#090909">
-  <meta name="description" content="Gold AI — منصة الذكاء الاصطناعي المتكاملة">
-  <link rel="manifest" href="manifest.webmanifest">
-  <link rel="stylesheet" href="style.css">
-  <title>GOLD AI</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070a0d"><meta name="description" content="Gold AI — منصة الذكاء الاصطناعي المتقدمة">
+<title>Gold AI</title>
+<link rel="stylesheet" href="style.css"><link rel="manifest" href="manifest.webmanifest">
 </head>
 <body>
-  <div class="ambient"></div>
-  <header class="topbar">
-    <a class="brand" href="#"><span class="brand-mark">G</span><span>GOLD <b>AI</b><small>INTELLIGENCE PLATFORM</small></span></a>
-    <div class="top-actions"><button id="langBtn" class="ghost">EN</button><button id="themeBtn" class="icon-btn" aria-label="تبديل المظهر">◐</button><button id="profileBtn" class="profile">م</button></div>
-  </header>
-  <div class="layout">
-    <aside class="sidebar">
-      <div class="side-label" data-ar="مساحة العمل" data-en="WORKSPACE">مساحة العمل</div>
-      <button class="nav active" data-view="home"><span>⌂</span><i data-ar="الرئيسية" data-en="Overview">الرئيسية</i></button>
-      <div class="side-label" data-ar="الأدوات الذكية" data-en="AI TOOLS">الأدوات الذكية</div>
-      <button class="nav" data-view="chat"><span>✧</span><i data-ar="مساعد الذكاء الاصطناعي" data-en="AI Assistant">مساعد الذكاء الاصطناعي</i></button>
-      <button class="nav" data-view="images"><span>▧</span><i data-ar="استوديو الصور" data-en="Image Studio">استوديو الصور</i></button>
-      <button class="nav" data-view="video"><span>▶</span><i data-ar="استوديو الفيديو" data-en="Video Studio">استوديو الفيديو</i></button>
-      <button class="nav" data-view="code"><span>⌘</span><i data-ar="مختبر البرمجة" data-en="Code Lab">مختبر البرمجة</i></button>
-      <button class="nav" data-view="files"><span>▤</span><i data-ar="تحليل الملفات" data-en="File Analysis">تحليل الملفات</i></button>
-      <button class="nav" data-view="voice"><span>◖</span><i data-ar="الأدوات الصوتية" data-en="Voice Tools">الأدوات الصوتية</i></button>
-      <div class="side-bottom"><div class="status-dot"></div><span data-ar="واجهة تجريبية — جاهزة للتطوير" data-en="Prototype — ready to extend">واجهة تجريبية — جاهزة للتطوير</span></div>
-    </aside>
-    <main class="main">
-      <section id="home" class="view show">
-        <div class="hero">
-          <div><div class="eyebrow"><span class="spark">✦</span> NEXT GENERATION AI</div><h1 data-ar="ذكاءٌ يصنع <em>الفرق</em>." data-en="Intelligence that <em>moves you</em>.">ذكاءٌ يصنع <em>الفرق</em>.</h1><p data-ar="كل أدواتك الذكية في مساحة واحدة. أنشئ، حلّل، تعلّم، وابتكر." data-en="Your intelligent toolkit in one place. Create, analyze, learn and build.">كل أدواتك الذكية في مساحة واحدة. أنشئ، حلّل، تعلّم، وابتكر.</p><button class="gold-btn" data-open="chat"><span>✧</span><span data-ar="ابدأ المحادثة" data-en="Start chatting">ابدأ المحادثة</span></button></div>
-          <div class="orb-wrap"><div class="orb"><span>G</span></div><div class="orbit o1"></div><div class="orbit o2"></div><div class="orbit o3"></div></div>
-        </div>
-        <div class="section-head"><div><div class="eyebrow">YOUR WORKSPACE</div><h2 data-ar="مركز الأدوات" data-en="Your AI toolkit">مركز الأدوات</h2></div><span class="tiny-tag">06 MODULES</span></div>
-        <div class="tool-grid">
-          <button class="tool-card" data-open="chat"><span class="tool-icon">✧</span><b data-ar="مساعد الذكاء الاصطناعي" data-en="AI Assistant">مساعد الذكاء الاصطناعي</b><small data-ar="اسأل، اكتب، لخّص، وحلّل" data-en="Ask, write, summarize and analyze">اسأل، اكتب، لخّص، وحلّل</small><span class="arrow">↗</span></button>
-          <button class="tool-card" data-open="images"><span class="tool-icon">▧</span><b data-ar="استوديو الصور" data-en="Image Studio">استوديو الصور</b><small data-ar="مساحة لإنشاء الصور وتعديلها" data-en="Create and edit visuals">مساحة لإنشاء الصور وتعديلها</small><span class="arrow">↗</span></button>
-          <button class="tool-card" data-open="video"><span class="tool-icon">▶</span><b data-ar="استوديو الفيديو" data-en="Video Studio">استوديو الفيديو</b><small data-ar="أدوات مساعدة للفيديو" data-en="Video utilities and workflow">أدوات مساعدة للفيديو</small><span class="arrow">↗</span></button>
-          <button class="tool-card" data-open="code"><span class="tool-icon">⌘</span><b data-ar="مختبر البرمجة" data-en="Code Lab">مختبر البرمجة</b><small data-ar="اكتب الأكواد ونظّم أفكارك" data-en="Write and organize code">اكتب الأكواد ونظّم أفكارك</small><span class="arrow">↗</span></button>
-          <button class="tool-card" data-open="files"><span class="tool-icon">▤</span><b data-ar="تحليل الملفات" data-en="File Analysis">تحليل الملفات</b><small data-ar="استعرض ملفاتك محلياً" data-en="Inspect files locally">استعرض ملفاتك محلياً</small><span class="arrow">↗</span></button>
-          <button class="tool-card" data-open="voice"><span class="tool-icon">◖</span><b data-ar="الأدوات الصوتية" data-en="Voice Tools">الأدوات الصوتية</b><small data-ar="تجربة واجهة الصوت" data-en="Voice interface preview">تجربة واجهة الصوت</small><span class="arrow">↗</span></button>
-        </div>
-        <div class="notice"><span>✦</span><div><b data-ar="ملاحظة حول النسخة الحالية" data-en="About this build">ملاحظة حول النسخة الحالية</b><p data-ar="هذه نسخة واجهة أولية. ربط نماذج الذكاء الاصطناعي وتسجيل الحسابات الآمن يحتاج خادماً ومفاتيح API خاصة." data-en="This is a frontend prototype. AI models and secure accounts require a backend and private API credentials.">هذه نسخة واجهة أولية. ربط نماذج الذكاء الاصطناعي وتسجيل الحسابات الآمن يحتاج خادماً ومفاتيح API خاصة.</p></div></div>
-      </section>
-      <section id="chat" class="view">
-        <div class="page-title"><div class="eyebrow">GOLD AI / ASSISTANT</div><h2 data-ar="مساعدك الذكي" data-en="Your AI assistant">مساعدك الذكي</h2><p data-ar="اكتب سؤالك في مساحة المحادثة." data-en="Type a prompt in the conversation area.">اكتب سؤالك في مساحة المحادثة.</p></div>
-        <div class="chat-panel"><div id="messages" class="messages"><div class="welcome"><span class="tool-icon">✧</span><h3 data-ar="أهلاً بك في Gold AI" data-en="Welcome to Gold AI">أهلاً بك في Gold AI</h3><p data-ar="هذه تجربة واجهة فقط — اربط مزوّد الذكاء الاصطناعي لتفعيل الإجابات." data-en="UI preview only — connect an AI provider to enable responses.">هذه تجربة واجهة فقط — اربط مزوّد الذكاء الاصطناعي لتفعيل الإجابات.</p></div></div><form id="chatForm" class="composer"><input id="prompt" placeholder="اكتب رسالتك هنا..." autocomplete="off"><button class="send" aria-label="إرسال">➤</button></form></div>
-      </section>
-      <section id="images" class="view"><div class="page-title"><div class="eyebrow">CREATIVE STUDIO</div><h2 data-ar="استوديو الصور" data-en="Image Studio">استوديو الصور</h2><p data-ar="اختر صورة من جهازك لمعاينتها. إنشاء الصور بالذكاء الاصطناعي يتطلب ربط خدمة خارجية." data-en="Choose an image to preview. AI generation requires an external service.">اختر صورة من جهازك لمعاينتها. إنشاء الصور بالذكاء الاصطناعي يتطلب ربط خدمة خارجية.</p></div><div class="upload-box"><div class="upload-symbol">▧</div><h3 data-ar="أضف صورة للمعاينة" data-en="Add an image to preview">أضف صورة للمعاينة</h3><label class="gold-btn file-label">اختيار صورة<input id="imageInput" type="file" accept="image/*" hidden></label><img id="imagePreview" class="preview" alt="معاينة الصورة"></div></section>
-      <section id="video" class="view"><div class="page-title"><div class="eyebrow">MOTION WORKSPACE</div><h2 data-ar="استوديو الفيديو" data-en="Video Studio">استوديو الفيديو</h2><p data-ar="معاينة ملف فيديو من جهازك. أدوات المعالجة تحتاج محركاً متخصصاً." data-en="Preview a local video. Processing requires a dedicated engine.">معاينة ملف فيديو من جهازك. أدوات المعالجة تحتاج محركاً متخصصاً.</p></div><div class="upload-box"><div class="upload-symbol">▶</div><h3 data-ar="اختر فيديو" data-en="Choose a video">اختر فيديو</h3><label class="gold-btn file-label">اختيار فيديو<input id="videoInput" type="file" accept="video/*" hidden></label><video id="videoPreview" class="preview" controls></video></div></section>
-      <section id="code" class="view"><div class="page-title"><div class="eyebrow">DEVELOPER SPACE</div><h2 data-ar="مختبر البرمجة" data-en="Code Lab">مختبر البرمجة</h2><p data-ar="مساحة محلية لكتابة الملاحظات البرمجية." data-en="A local scratchpad for code notes.">مساحة محلية لكتابة الملاحظات البرمجية.</p></div><div class="code-panel"><div class="code-head"><span>● ● ●</span><b>snippet.js</b><button id="copyCode" class="ghost">نسخ</button></div><textarea id="codeEditor" spellcheck="false">// Welcome to GOLD AI Code Lab\nfunction welcome() {\n  return \"Build something brilliant.\";\n}\n\nconsole.log(welcome());</textarea><div class="code-foot">LOCAL EDITOR · PREVIEW</div></div></section>
-      <section id="files" class="view"><div class="page-title"><div class="eyebrow">DOCUMENT INTELLIGENCE</div><h2 data-ar="تحليل الملفات" data-en="File Analysis">تحليل الملفات</h2><p data-ar="اختر ملفاً لعرض اسمه وحجمه ونوعه محلياً." data-en="Select a file to inspect its name, size and type locally.">اختر ملفاً لعرض اسمه وحجمه ونوعه محلياً.</p></div><div class="upload-box"><div class="upload-symbol">▤</div><label class="gold-btn file-label">اختيار ملف<input id="fileInput" type="file" hidden></label><div id="fileInfo" class="file-info">لم يتم اختيار ملف بعد</div></div></section>
-      <section id="voice" class="view"><div class="page-title"><div class="eyebrow">AUDIO INTERFACE</div><h2 data-ar="الأدوات الصوتية" data-en="Voice Tools">الأدوات الصوتية</h2><p data-ar="واجهة تجريبية لتجربة إدخال الصوت." data-en="A prototype voice input interface.">واجهة تجريبية لتجربة إدخال الصوت.</p></div><div class="upload-box voice-box"><div class="voice-wave">〰</div><button id="voiceBtn" class="gold-btn">● <span data-ar="بدء الإملاء الصوتي" data-en="Start voice typing">بدء الإملاء الصوتي</span></button><p id="voiceResult" class="file-info">تحتاج هذه الميزة إلى دعم المتصفح للميكروفون.</p></div></section>
-    </main>
+<aside class="sidebar">
+  <a class="brand" href="#"><span class="crown">♛</span><b>Gold <i>AI</i></b><small>INTELLIGENCE · ANALYSIS · SECURITY</small></a>
+  <nav>
+    <button class="nav active" data-page="home">⌂ <span data-ar="الرئيسية" data-en="Home">الرئيسية</span></button>
+    <button class="nav" data-page="chat">▢ <span data-ar="المحادثة الذكية" data-en="AI Chat">المحادثة الذكية</span></button>
+    <button class="nav" data-page="files">▰ <span data-ar="تحليل الملفات" data-en="File Analysis">تحليل الملفات</span></button>
+    <button class="nav" data-page="images">▧ <span data-ar="تحليل الصور" data-en="Image Analysis">تحليل الصور</span></button>
+    <button class="nav" data-page="code">‹/› <span data-ar="مساعد البرمجة" data-en="Code Assistant">مساعد البرمجة</span></button>
+    <button class="nav" data-page="audio">▥ <span data-ar="الأدوات الصوتية" data-en="Audio Tools">الأدوات الصوتية</span></button>
+    <div class="nav-sep"></div>
+    <button class="nav" data-page="settings">⚙ <span data-ar="الإعدادات" data-en="Settings">الإعدادات</span></button>
+    <button class="nav" data-page="about">ⓘ <span data-ar="حول التطبيق" data-en="About">حول التطبيق</span></button>
+  </nav>
+  <div class="status"><span></span><b data-ar="الواجهة جاهزة" data-en="Interface ready">الواجهة جاهزة</b><small>v1.1.0</small></div>
+</aside>
+<main class="main">
+<header class="top"><div class="crumb">GOLD AI <span>/</span> WORKSPACE</div><div class="actions"><button id="lang">EN</button><button class="avatar" aria-label="Profile">A</button></div></header>
+<section id="home" class="page">
+  <div class="welcome compact">
+  <div class="hero-mark"><span>♛</span><h1><span>Gold</span> <b>AI</b></h1><p data-ar="منصة الذكاء الاصطناعي المتقدمة" data-en="Advanced AI workspace">منصة الذكاء الاصطناعي المتقدمة</p></div>
+  <div class="searchbar"><span>✦</span><input id="prompt" placeholder="اكتب سؤالك هنا..." aria-label="Prompt"><button id="send" aria-label="Open chat">➤</button></div>
   </div>
-  <div id="profileModal" class="modal"><div class="modal-card"><button id="closeModal" class="close">×</button><div class="brand-mark">G</div><h3 data-ar="حساب Gold AI" data-en="Gold AI Account">حساب Gold AI</h3><p data-ar="نظام الحسابات الآمن سيتم تفعيله بعد ربط قاعدة البيانات والخادم." data-en="Secure accounts will be enabled after backend and database integration.">نظام الحسابات الآمن سيتم تفعيله بعد ربط قاعدة البيانات والخادم.</p><button id="modalOk" class="gold-btn">حسناً</button></div></div>
-  <script src="app.js"></script>
-</body>
-</html>
+  <div class="tools">
+    <button class="tool" data-page="chat"><span class="ico gold">▢</span><b>المحادثة الذكية</b><small>اسأل واحصل على إجابة</small><em>↗</em></button>
+    <button class="tool" data-page="files"><span class="ico cyan">▰</span><b>تحليل الملفات</b><small>افحص ملفاتك واستخرج المعلومات</small><em>↗</em></button>
+    <button class="tool" data-page="images"><span class="ico gold">▧</span><b>تحليل الصور</b><small>اكتشف التفاصيل</small><em>↗</em></button>
+    <button class="tool" data-page="code"><span class="ico cyan">‹/›</span><b>مساعد البرمجة</b><small>اكتب وعدّل الكود</small><em>↗</em></button>
+    <button class="tool" data-page="audio"><span class="ico gold">▥</span><b>الأدوات الصوتية</b><small>مساحة للمهام الصوتية</small><em>↗</em></button>
+  </div>
+  <footer>Gold AI <span>•</span> Smarter <span>•</span> Stronger <span>•</span> For You</footer>
+</section>
+<section id="workspace" class="page hidden">
+  <div class="page-title"><div><div class="overline">GOLD AI / TOOL</div><h2 id="title">المحادثة الذكية</h2></div><button id="back">العودة للرئيسية</button></div>
+  <div id="content" class="content"></div>
+</section>
+</main>
+<script src="app.js"></script>
+</body></html>

@@ -1,10 +1,1 @@
-{
-  "name": "Gold AI",
-  "short_name": "Gold AI",
-  "description": "منصة الذكاء الاصطناعي المتكاملة",
-  "start_url": "./",
-  "display": "standalone",
-  "background_color": "#090909",
-  "theme_color": "#090909",
-  "icons": []
-}
+{"name":"Gold AI","short_name":"Gold AI","start_url":"./","display":"standalone","background_color":"#070a0d","theme_color":"#070a0d","description":"A premium AI workspace for chat, files, images and code"}
